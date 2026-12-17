@@ -1,0 +1,33 @@
+
+# macOS
+.DS_Store
+
+# .NET build output
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# IDE
+.idea/
+.vscode/
+
+# Local configuration and secrets
+**/appsettings.Development.json
+**/appsettings.Local.json
+**/.env
+**/.env.*
+!**/.env.example
+
+# Test files and uploaded documents
+**/sample-*.pdf
+**/uploads/
+**/invoice-uploads/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak

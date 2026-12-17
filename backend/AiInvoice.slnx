@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../tests/AiInvoice.Domain.Tests/AiInvoice.Domain.Tests.csproj" />
+  <Project Path="AiInvoice.Api/AiInvoice.Api.csproj" />
+  <Project Path="AiInvoice.Application/AiInvoice.Application.csproj" />
+  <Project Path="AiInvoice.Domain/AiInvoice.Domain.csproj" />
+  <Project Path="AiInvoice.Infrastructure/AiInvoice.Infrastructure.csproj" />
+</Solution>
